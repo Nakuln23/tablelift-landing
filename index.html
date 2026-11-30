@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TableLift converts bank and credit-card statement PDFs into Excel, CSV, QuickBooks, Xero, and YNAB formats on your computer.">
+  <title>TableLift — Private PDF statement conversion</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true">▤</span><span data-app-name>TableLift</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#waitlist">Waitlist</a>
+      </nav>
+      <a class="button compact" href="#waitlist">Join the waitlist</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-layout">
+        <div>
+          <p class="eyebrow"><span class="dot"></span> Mac first · Windows coming soon</p>
+          <h1 id="hero-title">From bank statements<br class="desktop-break"> to clean spreadsheets.</h1>
+          <p class="hero-copy">Convert bank and credit-card statement PDFs, even scans, into Excel, CSV, or files ready for QuickBooks, Xero, and YNAB.</p>
+          <p class="privacy"><span aria-hidden="true">✓</span> Your statements never leave your computer.</p>
+          <form id="hero-form" class="hero-form" action="#waitlist" novalidate>
+            <label class="sr-only" for="hero-email">Email address for the waitlist</label>
+            <input id="hero-email" type="email" autocomplete="email" placeholder="Your email address" required>
+            <button class="button" type="submit">Join the waitlist <span aria-hidden="true">→</span></button>
+          </form>
+          <noscript><p><a href="#waitlist">Go to the full waitlist form</a></p></noscript>
+          <a class="founder-link" href="#waitlist" data-founder>Founder pricing $19 <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="mock">
+          <figcaption><span>Conversion preview</span><span>Fictional example</span></figcaption>
+          <div class="mock-body">
+            <div class="paper">
+              <div class="file-title"><span aria-hidden="true">▤</span> Statement.pdf</div>
+              <strong>Example Bank</strong>
+              <p>Monthly statement · May</p>
+              <dl>
+                <div><dt>Opening balance</dt><dd>$1,000</dd></div>
+                <div><dt>Closing balance</dt><dd>$1,250</dd></div>
+              </dl>
+            </div>
+            <span class="mock-arrow" aria-hidden="true">→</span>
+            <div class="sheet">
+              <div class="file-title"><span aria-hidden="true">▦</span> Transactions.xlsx</div>
+              <table aria-label="Example spreadsheet output">
+                <thead><tr><th scope="col">Date</th><th scope="col">Description</th><th scope="col">Amount</th></tr></thead>
+                <tbody>
+                  <tr><td>May 02</td><td>Deposit</td><td>+$350</td></tr>
+                  <tr><td>May 05</td><td>Supplies</td><td>−$75</td></tr>
+                  <tr><td>May 08</td><td>Parking</td><td>−$25</td></tr>
+                </tbody>
+              </table>
+              <span class="badge">Balanced ✓</span>
+            </div>
+          </div>
+          <div class="mock-footer"><span class="dot"></span> On-device conversion <span>PDF → Excel</span></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="problem-title">
+      <h2 id="problem-title">Month-end already has enough moving parts.</h2>
+      <div class="grid three pains">
+        <article><h3>Manual retyping</h3><p>Copying transactions line by line takes time and gives typos room to creep in.</p></article>
+        <article><h3>Sensitive uploads</h3><p>Web converters can require sending confidential client statements to a third party.</p></article>
+        <article><h3>Surprise subscription bills</h3><p>Recurring charges can catch you off guard, even in months when you barely use the tool.</p></article>
+      </div>
+    </section>
+
+    <section class="section tinted" aria-labelledby="steps-title">
+      <div class="wrap">
+        <h2 id="steps-title">From PDF to export in three steps.</h2>
+        <p class="section-intro">Every step runs on your computer.</p>
+        <ol class="grid three steps">
+          <li><h3>Open a statement</h3><p>Drop in a bank or credit-card statement PDF, or open it from the right-click menu.</p></li>
+          <li><h3>Review and reconcile</h3><p>Check the extracted transactions against the statement’s opening and closing balances.</p></li>
+          <li><h3>Export your file</h3><p>Choose Excel, CSV, QuickBooks, Xero, or YNAB and save the file locally.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section wrap" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">Built for the work you do every month.</h2>
+      <div class="grid three features">
+        <article><span class="feature-icon" aria-hidden="true">⌂</span><h3>Local and private</h3><p>Your statements never leave your computer. No account, no upload.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">▧</span><h3>Reads scanned statements</h3><p>On-device OCR reads text from scans so you can review and export the transactions.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">✓</span><h3>Balance check</h3><p>Verifies every statement by checking that the transactions reconcile its opening and closing balances.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">▥</span><h3>Remembers column fixes</h3><p>Fix a column once and reuse that correction on future statements from the same bank.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">↗</span><h3>Exports for your workflow</h3><p>Save to Excel or CSV, or export for QuickBooks, Xero, and YNAB.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">▱</span><h3>Right-click and batch</h3><p>Open PDFs from Finder or Explorer, or drop a batch into a watch folder.</p></article>
+      </div>
+    </section>
+
+    <section class="section tinted" aria-labelledby="comparison-title">
+      <div class="wrap">
+        <h2 id="comparison-title">Desktop and web converters compared.</h2>
+        <div class="comparison">
+          <table aria-labelledby="comparison-title">
+            <thead><tr><th scope="col">Workflow</th><th scope="col" data-app-name>TableLift</th><th scope="col">Typical web converters</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Where it runs</th><td>On your computer</td><td>Usually on remote servers</td></tr>
+              <tr><th scope="row">Upload required</th><td>No</td><td>Usually</td></tr>
+              <tr><th scope="row">Account required</th><td>No</td><td>Varies by service</td></tr>
+              <tr><th scope="row">Balance check</th><td>Opening and closing balances</td><td>Varies by service</td></tr>
+              <tr><th scope="row">Batch / watch folder</th><td>Local watch folder</td><td>Some accept batch uploads</td></tr>
+              <tr><th scope="row">Price model</th><td>One-time purchase</td><td>Varies by service</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap pricing-layout" id="pricing" aria-labelledby="pricing-title">
+      <div>
+        <h2 id="pricing-title">Pay once.</h2>
+        <p class="section-intro">One-time purchase. No subscription.</p>
+        <p class="platform">Mac first · Windows coming soon</p>
+      </div>
+      <div class="pricing-card">
+        <p class="eyebrow">Founder pre-sale</p>
+        <p class="price">$19</p>
+        <p><strong>$29 regular price</strong> · One-time</p>
+        <p>Includes one year of updates.</p>
+        <a class="button" href="#waitlist" data-founder>Founder pricing $19 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section tinted" id="waitlist" aria-labelledby="waitlist-title">
+      <div class="wrap waitlist-layout">
+        <div>
+          <h2 id="waitlist-title">Join the waitlist.</h2>
+          <p class="section-intro">Get launch and founder pre-sale updates. Tell us how you work with statements today.</p>
+          <p class="note" id="founder-note" tabindex="-1" hidden>The $19 founder pre-sale opens soon. Join the waitlist to be first in line.</p>
+          <noscript><p class="note">The $19 founder pre-sale opens soon. Enable JavaScript to use the waitlist form.</p></noscript>
+        </div>
+        <div class="form-card">
+          <!-- Submissions are not stored yet until the endpoint is set. -->
+          <form id="waitlist-form" novalidate>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><span class="error" id="email-error"></span></div>
+            <div class="field-row">
+              <div class="field"><label for="role">Role</label><select id="role" name="role" required aria-describedby="role-error"><option value="">Select your role</option><option>Bookkeeper</option><option>Accountant</option><option>Small-business owner</option><option>Other</option></select><span class="error" id="role-error"></span></div>
+              <div class="field"><label for="platform">Platform interest</label><select id="platform" name="platform" required aria-describedby="platform-error"><option value="">Select a platform</option><option>Mac</option><option>Windows</option><option>Both</option></select><span class="error" id="platform-error"></span></div>
+            </div>
+            <div class="field"><label for="banks">Banks used</label><input id="banks" name="banks" type="text" placeholder="Bank names only" autocomplete="off" required aria-describedby="banks-error"><span class="error" id="banks-error"></span></div>
+            <div class="field"><label for="statements">Statements per month</label><select id="statements" name="statements_per_month" required aria-describedby="statements-error"><option value="">Select a range</option><option>1–10</option><option>11–50</option><option>51–200</option><option>200+</option></select><span class="error" id="statements-error"></span></div>
+            <button class="button" type="submit" disabled>Join the waitlist <span aria-hidden="true">→</span></button>
+            <p class="error" id="submit-error" role="alert"></p>
+          </form>
+          <div id="thanks" tabindex="-1" hidden><h3>Thanks for your interest!</h3><p id="thanks-message"></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap faq" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Frequently asked questions</h2>
+      <details><summary>Will my statements be uploaded?</summary><p>No. PDF reading, OCR, balance checks, and exports all run on your computer. The desktop app requires no account.</p></details>
+      <details><summary>When will Mac and Windows be available?</summary><p>Mac is planned for the first release. Windows will follow.</p></details>
+      <details><summary>Can I use scanned PDFs?</summary><p>Yes. On-device OCR reads transaction text from scans so you can review it before export.</p></details>
+      <details><summary>Which formats can I export?</summary><p>Excel and CSV, plus files prepared for import into QuickBooks, Xero, and YNAB.</p></details>
+      <details><summary>What does the purchase include?</summary><p>The founder pre-sale is $19 and the regular price is $29. Both are one-time purchases that include one year of updates.</p></details>
+      <details><summary>What happens after I join the waitlist?</summary><p>Once signups are live, waitlist members will receive email updates about the founder pre-sale and launch.</p></details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="#top"><span class="mark" aria-hidden="true">▤</span><span data-app-name>TableLift</span></a>
+        <p>This waitlist site accepts signup details only. The planned desktop app processes statements locally.</p>
+        <p>© 2026 <span data-app-name>TableLift</span>. <span data-app-name>TableLift</span> is a working name.</p>
+      </div>
+      <nav aria-label="Footer navigation"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#waitlist">Waitlist</a><a href="#faq">FAQ</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
