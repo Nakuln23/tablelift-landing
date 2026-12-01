@@ -34,10 +34,10 @@
           <p class="privacy"><span aria-hidden="true">✓</span> Your statements never leave your computer.</p>
           <form id="hero-form" class="hero-form" action="#waitlist" novalidate>
             <label class="sr-only" for="hero-email">Email address for the waitlist</label>
-            <input id="hero-email" type="email" autocomplete="email" placeholder="Your email address" required>
+            <input id="hero-email" type="email" autocomplete="email" placeholder="Your email address" required aria-describedby="hero-email-error">
             <button class="button" type="submit">Join the waitlist <span aria-hidden="true">→</span></button>
           </form>
-          <noscript><p><a href="#waitlist">Go to the full waitlist form</a></p></noscript>
+          <p class="error" id="hero-email-error" aria-live="polite"></p>
           <a class="founder-link" href="#waitlist" data-founder>Founder pricing $19 <span aria-hidden="true">↗</span></a>
         </div>
         <figure class="mock">
@@ -144,22 +144,16 @@
           <h2 id="waitlist-title">Join the waitlist.</h2>
           <p class="section-intro">Get launch and founder pre-sale updates. Tell us how you work with statements today.</p>
           <p class="note" id="founder-note" tabindex="-1" hidden>The $19 founder pre-sale opens soon. Join the waitlist to be first in line.</p>
-          <noscript><p class="note">The $19 founder pre-sale opens soon. Enable JavaScript to use the waitlist form.</p></noscript>
         </div>
         <div class="form-card">
-          <!-- Submissions are not stored yet until the endpoint is set. -->
-          <form id="waitlist-form" novalidate>
-            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><span class="error" id="email-error"></span></div>
-            <div class="field-row">
-              <div class="field"><label for="role">Role</label><select id="role" name="role" required aria-describedby="role-error"><option value="">Select your role</option><option>Bookkeeper</option><option>Accountant</option><option>Small-business owner</option><option>Other</option></select><span class="error" id="role-error"></span></div>
-              <div class="field"><label for="platform">Platform interest</label><select id="platform" name="platform" required aria-describedby="platform-error"><option value="">Select a platform</option><option>Mac</option><option>Windows</option><option>Both</option></select><span class="error" id="platform-error"></span></div>
-            </div>
-            <div class="field"><label for="banks">Banks used</label><input id="banks" name="banks" type="text" placeholder="Bank names only" autocomplete="off" required aria-describedby="banks-error"><span class="error" id="banks-error"></span></div>
-            <div class="field"><label for="statements">Statements per month</label><select id="statements" name="statements_per_month" required aria-describedby="statements-error"><option value="">Select a range</option><option>1–10</option><option>11–50</option><option>51–200</option><option>200+</option></select><span class="error" id="statements-error"></span></div>
-            <button class="button" type="submit" disabled>Join the waitlist <span aria-hidden="true">→</span></button>
-            <p class="error" id="submit-error" role="alert"></p>
-          </form>
-          <div id="thanks" tabindex="-1" hidden><h3>Thanks for your interest!</h3><p id="thanks-message"></p></div>
+          <iframe
+            id="waitlist-embed"
+            data-tally-src="https://tally.so/embed/X50Vbj?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+            loading="lazy"
+            width="100%"
+            height="400"
+            title="TableLift waitlist"></iframe>
+          <noscript><p><a href="https://tally.so/r/X50Vbj">Open the waitlist form on Tally</a></p></noscript>
         </div>
       </div>
     </section>
@@ -171,14 +165,14 @@
       <details><summary>Can I use scanned PDFs?</summary><p>Yes. On-device OCR reads transaction text from scans so you can review it before export.</p></details>
       <details><summary>Which formats can I export?</summary><p>Excel and CSV, plus files prepared for import into QuickBooks, Xero, and YNAB.</p></details>
       <details><summary>What does the purchase include?</summary><p>The founder pre-sale is $19 and the regular price is $29. Both are one-time purchases that include one year of updates.</p></details>
-      <details><summary>What happens after I join the waitlist?</summary><p>Once signups are live, waitlist members will receive email updates about the founder pre-sale and launch.</p></details>
+      <details><summary>What happens after I join the waitlist?</summary><p>Waitlist members will receive email updates about the founder pre-sale and launch.</p></details>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <div><a class="brand" href="#top"><span class="mark" aria-hidden="true">▤</span><span data-app-name>TableLift</span></a>
-        <p>This waitlist site accepts signup details only. The planned desktop app processes statements locally.</p>
+        <p>Waitlist signups are collected via Tally. The planned desktop app processes statements locally without uploading them.</p>
         <p>© 2026 <span data-app-name>TableLift</span>. <span data-app-name>TableLift</span> is a working name.</p>
       </div>
       <nav aria-label="Footer navigation"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#waitlist">Waitlist</a><a href="#faq">FAQ</a></nav>
